@@ -10,11 +10,15 @@ const options = {
             description: 'API REST para la gestión de votantes, candidatos y votaciones.'
         },
         servers: [
-            {
-                url: 'http://localhost:3000',
-                description: 'Servidor local'
-            }
-        ],
+    {
+        url: 'https://voting-api-eeoz.onrender.com',
+        description: 'Servidor de producción'
+    },
+    {
+        url: 'http://localhost:3000',
+        description: 'Servidor local'
+    }
+],
         tags: [
             { name: 'Votantes', description: 'Gestión de votantes' },
             { name: 'Candidatos', description: 'Gestión de candidatos' },
